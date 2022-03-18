@@ -1,11 +1,17 @@
 # Introduction
-For this milestone we used 
+For this milestone we used the JDeoderant plugin with the JetBrains IntelliJ IDE. 
 
-# Bloaters
+# Long Method
 
-# Object-Oriented Abusers 
+## Refactor by extracting logic 
 
-# Change Preventers
+# Large Class
+
+## Refactor by extracting class
+
+# Switch statements
+
+
 
 # Dispensable
 
